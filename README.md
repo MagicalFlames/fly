@@ -1,6 +1,8 @@
-# 群岛战区 · 像素空战模拟
+# 像素空战
 
 纯前端体素群岛地形 + WebGL 原生超分锐化/激波马赫环尾焰 + 实时 Web Audio 航空合成音效空战游戏。
+
+在线畅玩：https://magicalflames.github.io/fly/
 
 ## 操作说明
 
